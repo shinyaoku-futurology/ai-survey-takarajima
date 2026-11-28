@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AIの使い方アンケート｜北野93期のみなさんへ</title>
+<meta name="description" content="監修する書籍（ムック）のためのアンケートです。ほとんどタップで選ぶだけ、1分ほどで終わります。奥 真也">
+<meta property="og:title" content="AIの使い方アンケート｜北野93期のみなさんへ">
+<meta property="og:description" content="監修する書籍（ムック）のためのアンケートです。ほとんどタップで選ぶだけ、1分ほどで終わります。">
+<meta property="og:image" content="https://shinyaoku-futurology.github.io/ai-survey-takarajima/og.jpg">
+<meta property="og:url" content="https://shinyaoku-futurology.github.io/ai-survey-takarajima/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shinyaoku-futurology.github.io/ai-survey-takarajima/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2748%27 fill=%27%230e8f86%27/%3E%3Ctext x=%2750%27 y=%2766%27 font-size=%2752%27 text-anchor=%27middle%27 fill=%27white%27%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#123047; --teal:#0e8f86; --teal-deep:#0a6f68; --mint:#e6f6f3; --mint-2:#cdeee8;
+  --coral:#ff7a50; --cream:#fffaf3; --muted:#52707e; --line:rgba(18,48,71,.14);
+  --shadow:0 10px 26px rgba(18,48,71,.12); --r:18px;
+  --font:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--font);color:var(--navy);line-height:1.65;-webkit-font-smoothing:antialiased;min-height:100dvh;
+  background:radial-gradient(ellipse 120% 50% at 50% -8%,#bfe9e2 0%,transparent 60%),linear-gradient(180deg,#e6f6f3 0%,#f7fcfb 30%,#fffdf9 100%)}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer;border:0}
+.page{width:min(520px,100%);margin:0 auto;padding:14px 14px 56px;padding-bottom:max(56px,env(safe-area-inset-bottom))}
+
+/* progress */
+.progress{position:sticky;top:0;z-index:10;margin:0 -14px 10px;padding:8px 14px;background:rgba(247,252,251,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.progress-row{display:flex;justify-content:space-between;font-size:.75rem;font-weight:700;color:var(--teal-deep)}
+.bar{height:6px;border-radius:99px;background:var(--mint-2);margin-top:5px;overflow:hidden}
+.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),#35c2b3);border-radius:99px;transition:width .3s}
+
+/* hero */
+.badge{display:inline-block;padding:4px 12px;border-radius:99px;background:#fff;border:1px solid var(--mint-2);font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--teal-deep)}
+h1{margin:10px 0 0;font-size:clamp(1.5rem,6.4vw,1.9rem);font-weight:900;line-height:1.3;letter-spacing:.01em}
+h1 span{color:var(--teal)}
+.hero{display:flex;gap:10px;align-items:flex-end;margin-top:6px}
+.hero-pic{flex:0 0 112px;width:112px;height:112px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:var(--shadow);background:#fff}
+.hello{position:relative;flex:1;background:#fff;border:1.5px solid var(--mint-2);border-radius:16px;padding:12px 13px;font-size:.88rem;box-shadow:var(--shadow)}
+.hello::before{content:"";position:absolute;left:-8px;bottom:26px;border:7px solid transparent;border-right-color:#fff;border-left:0;filter:drop-shadow(-1px 0 0 var(--mint-2))}
+.hello b{color:var(--teal-deep)}
+.note{margin:12px 0 0;padding:10px 13px;border-radius:14px;background:var(--cream);border:1px dashed #f0cfae;font-size:.8rem;color:#6b4a2b}
+
+/* cards */
+.card{margin-top:16px;padding:16px 14px 16px;background:#fff;border-radius:var(--r);box-shadow:var(--shadow);border:1px solid rgba(18,48,71,.06)}
+.q-head{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}
+.q-no{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-weight:900;display:grid;place-items:center;font-size:.95rem}
+.q-title{margin:0;font-size:1.02rem;font-weight:900;line-height:1.45}
+.q-sub{display:block;font-size:.76rem;font-weight:500;color:var(--muted);margin-top:2px}
+.tag{display:inline-block;font-size:.66rem;font-weight:700;padding:1px 7px;border-radius:99px;background:var(--mint);color:var(--teal-deep);margin-left:6px;vertical-align:2px}
+
+.opts{display:grid;gap:8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt label{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 12px;border-radius:14px;border:2px solid var(--line);background:#fbfdfd;font-weight:700;font-size:.95rem;line-height:1.35;transition:.15s;-webkit-tap-highlight-color:transparent;user-select:none}
+.opt label small{display:block;font-weight:500;font-size:.72rem;color:var(--muted)}
+.opt input:focus-visible+label{outline:3px solid #7fd6cb;outline-offset:2px}
+.opt input:checked+label{border-color:var(--teal);background:var(--mint);box-shadow:0 0 0 3px rgba(14,143,134,.14)}
+.opt input:checked+label::after{content:"✓";margin-left:auto;flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:.8rem}
+.opt input:checked+label.ai{border-color:var(--c)}
+.opt input:checked+label.ai::after{background:var(--c)}
+.mark{flex:0 0 auto;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:.95rem;letter-spacing:-.02em;background:var(--c);box-shadow:inset 0 -3px 0 rgba(0,0,0,.14)}
+.mark.merin{padding:0;overflow:hidden;background:#fff;border:2px solid var(--c)}
+.mark.merin img{width:100%;height:100%;object-fit:cover}
+.mark.none{background:#e5ebee;color:#5c7684}
+.other-wrap{display:none;margin-top:8px}
+.other-wrap.show{display:block}
+input[type=text],textarea{width:100%;font:inherit;font-size:16px;color:var(--navy);padding:11px 12px;border:2px solid var(--line);border-radius:12px;background:#fbfdfd}
+input[type=text]:focus,textarea:focus{outline:none;border-color:var(--teal);background:#fff}
+textarea{min-height:110px;resize:vertical}
+
+/* free answer */
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}
+.tabs button{padding:9px 4px;border-radius:12px;background:#f1f6f7;color:var(--muted);font-weight:700;font-size:.82rem;line-height:1.3;border:2px solid transparent}
+.tabs button[aria-selected=true]{background:var(--mint);color:var(--teal-deep);border-color:var(--teal)}
+.pane{display:none}.pane.show{display:block}
+.rec-box{text-align:center;padding:6px 0}
+.rec-btn{width:84px;height:84px;border-radius:50%;background:var(--coral);color:#fff;font-weight:900;font-size:.85rem;box-shadow:0 8px 18px rgba(255,122,80,.4);position:relative}
+.rec-btn.on{background:#e23b3b;animation:pulse 1.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(226,59,59,.5)}100%{box-shadow:0 0 0 22px rgba(226,59,59,0)}}
+.timer{margin-top:8px;font-weight:900;font-size:1.3rem;font-variant-numeric:tabular-nums}
+.hint{font-size:.76rem;color:var(--muted);margin:6px 0 0}
+audio{width:100%;margin-top:10px}
+.linkbtn{background:none;color:var(--teal-deep);text-decoration:underline;font-weight:700;font-size:.82rem;padding:6px}
+.warn{display:none;margin-top:10px;padding:10px 12px;border-radius:12px;background:#fff4ec;border:1px solid #ffd2b8;font-size:.8rem;color:#7a3a16}
+.warn.show{display:block}
+.warn a{display:inline-block;margin-top:6px;padding:9px 14px;border-radius:99px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none}
+.file-btn{display:block;width:100%;padding:14px;border-radius:14px;border:2px dashed var(--teal);background:var(--mint);color:var(--teal-deep);font-weight:700;text-align:center}
+.file-name{font-size:.8rem;margin-top:8px;word-break:break-all}
+
+.send{margin-top:20px;width:100%;padding:17px;border-radius:99px;background:linear-gradient(180deg,#14a79c,var(--teal-deep));color:#fff;font-weight:900;font-size:1.08rem;box-shadow:0 10px 22px rgba(10,111,104,.32)}
+.send:disabled{opacity:.6}
+.msg{margin-top:10px;font-size:.85rem;font-weight:700;color:#c0392b;text-align:center;min-height:1.2em}
+.foot{margin-top:22px;text-align:center;font-size:.72rem;color:var(--muted)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+/* thanks */
+#thanks{display:none;text-align:center;padding-top:30px}
+#thanks img{width:170px;height:170px;border-radius:50%;margin:0 auto;border:5px solid #fff;box-shadow:var(--shadow)}
+#thanks h2{font-size:1.6rem;font-weight:900;margin:16px 0 6px}
+#thanks p{margin:6px 0;font-size:.92rem}
+.testmode{display:none;margin-top:12px;padding:8px 12px;border-radius:12px;background:#fff4ec;color:#7a3a16;font-size:.8rem;font-weight:700}
+</style>
+</head>
+<body>
+<div class="page">
+ <div class="progress" id="progress"><div class="progress-row"><span>答えた数</span><span id="pcount">0 / 4</span></div><div class="bar"><i id="pbar"></i></div></div>
+
+ <div id="formView">
+  <span class="badge">北野93期のみなさんへ</span>
+  <h1>AIの<span>使い方</span>アンケート</h1>
+  <div class="hero">
+    <img class="hero-pic" src="assets/merin_magic.jpg" alt="メリン" width="112" height="112">
+    <div class="hello">みなさん、こんにちは。奥です。<b>監修する書籍（ムック）のためのアンケートですみませんが</b>、ご協力をお願いします。ほとんどタップで選ぶだけ、1分ほどで終わります。</div>
+  </div>
+  <p class="note">いただいた答えは、ムックの研究や誌面づくりに使います。お名前は書かなくても大丈夫です。</p>
+
+  <form id="f" autocomplete="off" novalidate>
+   <input class="hp" type="text" name="website" id="website" tabindex="-1" aria-hidden="true" autocomplete="off">
+
+   <!-- Q1 -->
+   <section class="card" id="c1">
+    <div class="q-head"><div class="q-no">1</div><h2 class="q-title">使っているAIは？<span class="q-sub">あてはまるものを全部タップ</span></h2></div>
+    <div class="opts two" id="q1">
+     <div class="opt"><input type="checkbox" name="ai" id="a1" value="ChatGPT"><label for="a1" class="ai" style="--c:#10a37f"><span class="mark">GPT</span>ChatGPT</label></div>
+     <div class="opt"><input type="checkbox" name="ai" id="a2" value="Gemini"><label for="a2" class="ai" style="--c:#5b6ee1"><span class="mark" style="background:linear-gradient(135deg,#4a8df6,#9b6bf0 60%,#e56fb0)">G</span>Gemini</label></div>
+     <div class="opt"><input type="checkbox" name="ai" id="a3" value="Claude"><label for="a3" class="ai" style="--c:#d97757"><span class="mark">C</span>Claude</label></div>
+     <div class="opt"><input type="checkbox" name="ai" id="a4" value="Grok"><label for="a4" class="ai" style="--c:#1b1b1f"><span class="mark">Gk</span>Grok</label></div>
+     <div class="opt"><input type="checkbox" name="ai" id="a5" value="Copilot"><label for="a5" class="ai" style="--c:#0f6cbd"><span class="mark">Co</span>Copilot</label></div>
+     <div class="opt"><input type="checkbox" name="ai" id="a6" value="マジシャンメリン"><label for="a6" class="ai" style="--c:#e0b84a"><span class="mark merin"><img src="assets/merin_face.jpg" alt=""></span><span>マジシャン<br>メリン</span></label></div>
+     <div class="opt"><input type="checkbox" name="ai" id="a7" value="その他"><label for="a7" class="ai" style="--c:#7a8a93"><span class="mark" style="background:#7a8a93">…</span>その他</label></div>
+     <div class="opt"><input type="checkbox" name="ai" id="a8" value="使っていない"><label for="a8" class="ai" style="--c:#5c7684"><span class="mark none">×</span><span style="white-space:nowrap;font-size:.88rem">使っていない</span></label></div>
+    </div>
+    <div class="other-wrap" id="otherWrap"><input type="text" id="otherAi" maxlength="80" placeholder="AIの名前（例：Perplexity）"></div>
+   </section>
+
+   <!-- Q2 -->
+   <section class="card" id="c2">
+    <div class="q-head"><div class="q-no">2</div><h2 class="q-title">どのくらい使っていますか？<span class="q-sub">AI全体で、ひとつ選んでください</span></h2></div>
+    <div class="opts">
+     <div class="opt"><input type="radio" name="freq" id="f1" value="毎日"><label for="f1">毎日</label></div>
+     <div class="opt"><input type="radio" name="freq" id="f2" value="週に数回"><label for="f2">週に数回</label></div>
+     <div class="opt"><input type="radio" name="freq" id="f3" value="月に数回"><label for="f3">月に数回</label></div>
+     <div class="opt"><input type="radio" name="freq" id="f4" value="ほとんど使わない"><label for="f4">ほとんど使わない</label></div>
+    </div>
+   </section>
+
+   <!-- Q3 -->
+   <section class="card" id="c3">
+    <div class="q-head"><div class="q-no">3</div><h2 class="q-title">無料？ 有料？<span class="q-sub">月額のめやす。ドルは米ドルです</span></h2></div>
+    <div class="opts">
+     <div class="opt"><input type="radio" name="plan" id="p1" value="無料だけ"><label for="p1">無料だけ</label></div>
+     <div class="opt"><input type="radio" name="plan" id="p2" value="有料（月20〜30ドルくらい）"><label for="p2"><span>有料<small>月20〜30ドルくらい</small></span></label></div>
+     <div class="opt"><input type="radio" name="plan" id="p3" value="有料（月200〜300ドルくらい）"><label for="p3"><span>有料<small>月200〜300ドルくらい</small></span></label></div>
+     <div class="opt"><input type="radio" name="plan" id="p4" value="わからない"><label for="p4">わからない</label></div>
+    </div>
+   </section>
+
+   <!-- Q4 -->
+   <section class="card" id="c4">
+    <div class="q-head"><div class="q-no">4</div><h2 class="q-title">医療や健康のことにも使っていますか？<span class="q-sub">健診結果、薬、体調の相談など</span></h2></div>
+    <div class="opts">
+     <div class="opt"><input type="radio" name="med" id="m1" value="よく使う"><label for="m1">よく使う</label></div>
+     <div class="opt"><input type="radio" name="med" id="m2" value="たまに使う"><label for="m2">たまに使う</label></div>
+     <div class="opt"><input type="radio" name="med" id="m3" value="使ったことはない"><label for="m3">使ったことはない</label></div>
+    </div>
+   </section>
+
+   <!-- Q5 -->
+   <section class="card" id="c5">
+    <div class="q-head"><div class="q-no" style="background:var(--coral)">5</div><h2 class="q-title">ひとこと、あれば<span class="tag">任意</span><span class="q-sub">困っていること、便利だったこと、何でも。書いても、話してもOK</span></h2></div>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-pane="pText">✏️ 書く</button>
+      <button type="button" role="tab" aria-selected="false" data-pane="pRec">🎙 録音する</button>
+      <button type="button" role="tab" aria-selected="false" data-pane="pFile">📎 ファイル</button>
+    </div>
+    <div class="pane show" id="pText"><textarea id="free" maxlength="2000" placeholder="ここに書いてください"></textarea></div>
+    <div class="pane" id="pRec">
+      <div class="rec-box">
+        <button type="button" class="rec-btn" id="recBtn">録音<br>はじめる</button>
+        <div class="timer" id="timer">0:00</div>
+        <p class="hint" id="recHint">ボタンを押して話し、もう一度押すと止まります（最長3分）</p>
+        <audio id="player" controls style="display:none"></audio>
+        <button type="button" class="linkbtn" id="recReset" style="display:none">録音をやり直す</button>
+      </div>
+      <div class="warn" id="recWarn"></div>
+    </div>
+    <div class="pane" id="pFile">
+      <label class="file-btn" for="fileIn">📎 スマホの音声ファイルを選ぶ<br><small style="font-weight:500">ボイスメモなど（8MBまで）</small></label>
+      <input type="file" id="fileIn" accept="audio/*,.m4a,.mp3,.wav,.aac,.ogg,.webm,.amr" style="display:none">
+      <div class="file-name" id="fileName"></div>
+      <button type="button" class="linkbtn" id="fileReset" style="display:none">選びなおす</button>
+    </div>
+   </section>
+
+   <!-- name -->
+   <section class="card" id="c6">
+    <div class="q-head"><div class="q-no" style="background:#8aa0ab">✎</div><h2 class="q-title">お名前<span class="tag">任意</span><span class="q-sub">書いてもらえると、あとで聞きたくなったときに助かります</span></h2></div>
+    <input type="text" id="name" maxlength="60" placeholder="例：奥">
+   </section>
+
+   <button type="submit" class="send" id="send">送信する</button>
+   <div class="msg" id="msg" role="alert"></div>
+  </form>
+  <div class="foot">奥 真也　／　ムック監修のためのアンケート</div>
+ </div>
+
+ <div id="thanks">
+  <img src="assets/merin_magic.jpg" alt="メリン">
+  <h2>ありがとうございました！</h2>
+  <p>答えを受け取りました。ムックづくりに役立てます。</p>
+  <p>このページは閉じて大丈夫です。</p>
+  <div class="testmode" id="testNote"></div>
+ </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+/* ===== 設定 ===== */
+// Google Apps Script（ウェブアプリ）のURL。空のままなら「テストモード」で、どこにも送信しません。
+var ENDPOINT = "";
+var MAX_REC_SEC = 180;
+var MAX_FILE_BYTES = 8 * 1024 * 1024;
+/* ================ */
+
+var $ = function(s){return document.querySelector(s)};
+var $$ = function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var qs = new URLSearchParams(location.search);
+var isTest = qs.get('test') === '1';
+var ua = navigator.userAgent || '';
+var inLine = / Line\//i.test(ua);
+
+/* --- 進み具合 --- */
+function answered(){
+  var n = 0;
+  if ($$('input[name=ai]:checked').length) n++;
+  if ($('input[name=freq]:checked')) n++;
+  if ($('input[name=plan]:checked')) n++;
+  if ($('input[name=med]:checked')) n++;
+  return n;
+}
+function updateProgress(){
+  var n = answered();
+  $('#pcount').textContent = n + ' / 4';
+  $('#pbar').style.width = (n/4*100) + '%';
+}
+document.addEventListener('change', function(){ updateProgress(); var m=$('#msg'); if(m) m.textContent=''; });
+
+/* --- Q1：「使っていない」は他と同時に選べない／その他は入力欄 --- */
+var none = $('#a8'), other = $('#a7');
+$$('input[name=ai]').forEach(function(el){
+  el.addEventListener('change', function(){
+    if (el === none && none.checked) { $$('input[name=ai]').forEach(function(x){ if(x!==none) x.checked=false; }); }
+    else if (el !== none && el.checked) { none.checked = false; }
+    $('#otherWrap').classList.toggle('show', other.checked);
+    updateProgress();
+  });
+});
+
+/* --- タブ --- */
+$$('.tabs button').forEach(function(b){
+  b.addEventListener('click', function(){
+    $$('.tabs button').forEach(function(x){ x.setAttribute('aria-selected', x===b ? 'true':'false'); });
+    $$('.pane').forEach(function(p){ p.classList.toggle('show', p.id === b.dataset.pane); });
+  });
+});
+
+/* --- 録音 --- */
+var recBtn=$('#recBtn'), timerEl=$('#timer'), player=$('#player'), recReset=$('#recReset'), warn=$('#recWarn');
+var mr=null, chunks=[], stream=null, tick=null, t0=0, recBlob=null, recSec=0, recMime='';
+function extUrl(){
+  var u = new URL(location.href); u.searchParams.set('openExternalBrowser','1'); return u.toString();
+}
+function showWarn(html){ warn.innerHTML = html; warn.classList.add('show'); }
+function externalLink(){ return '<br><a href="'+extUrl()+'">ブラウザで開きなおす</a>'; }
+var canRec = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+if (!canRec) {
+  showWarn('この画面では録音が使えません。'+(inLine?'LINEの中で開いているためかもしれません。':'')+'下のボタンでSafariやChromeで開きなおすか、「📎 音声ファイル」から、スマホのボイスメモを選んでください。'+externalLink());
+  recBtn.disabled = true; recBtn.style.opacity = .4;
+} else if (inLine) {
+  showWarn('LINEの中だと、録音できないことがあります。うまくいかないときは、ブラウザで開きなおすか、「📎 音声ファイル」からボイスメモを選んでください。'+externalLink());
+}
+function pickMime(){
+  var c=['audio/webm;codecs=opus','audio/webm','audio/mp4','audio/ogg;codecs=opus'];
+  for (var i=0;i<c.length;i++){ if (window.MediaRecorder && MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(c[i])) return c[i]; }
+  return '';
+}
+function fmt(s){ s=Math.floor(s); return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2); }
+function stopRec(){ if (mr && mr.state !== 'inactive') mr.stop(); }
+recBtn.addEventListener('click', function(){
+  if (mr && mr.state === 'recording') { stopRec(); return; }
+  navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
+    stream = s; chunks = [];
+    var mt = pickMime();
+    try { mr = mt ? new MediaRecorder(s,{mimeType:mt}) : new MediaRecorder(s); }
+    catch(e){ s.getTracks().forEach(function(t){t.stop();}); showWarn('録音をはじめられませんでした。ブラウザで開きなおすか、「📎 音声ファイル」を使ってください。'+externalLink()); return; }
+    recMime = mr.mimeType || mt || 'audio/webm';
+    mr.ondataavailable = function(ev){ if (ev.data && ev.data.size) chunks.push(ev.data); };
+    mr.onstop = function(){
+      clearInterval(tick);
+      stream.getTracks().forEach(function(t){t.stop();});
+      recSec = Math.min(MAX_REC_SEC, (Date.now()-t0)/1000);
+      recBlob = new Blob(chunks,{type:recMime});
+      recBtn.classList.remove('on'); recBtn.innerHTML='録音<br>はじめる'; recBtn.style.display='none';
+      if (recBlob.size < 1000) { recBlob = null; recBtn.style.display=''; $('#recHint').textContent='音が入っていないようです。もう一度録音してください。'; return; }
+      if (recBlob.size > MAX_FILE_BYTES) { recBlob = null; recBtn.style.display=''; $('#recHint').textContent='録音が大きすぎます。もう少し短く録音してください。'; return; }
+      player.src = URL.createObjectURL(recBlob); player.style.display='block'; recReset.style.display='inline-block';
+      $('#recHint').textContent='聞きなおして、よければ「送信する」を押してください。';
+    };
+    mr.start(); t0 = Date.now();
+    recBtn.classList.add('on'); recBtn.innerHTML='止める'; $('#recHint').textContent='録音中…もう一度押すと止まります';
+    tick = setInterval(function(){
+      var s2=(Date.now()-t0)/1000; timerEl.textContent = fmt(s2);
+      if (s2 >= MAX_REC_SEC) stopRec();
+    }, 250);
+  }).catch(function(err){
+    var denied = err && (err.name==='NotAllowedError' || err.name==='SecurityError');
+    showWarn((denied ? 'マイクの使用が許可されていません。' : '録音を始められませんでした。')+'ブラウザで開きなおすか、「📎 音声ファイル」からボイスメモを選んでください。'+externalLink());
+  });
+});
+recReset.addEventListener('click', function(){
+  recBlob=null; recSec=0; player.removeAttribute('src'); player.style.display='none'; recReset.style.display='none';
+  recBtn.style.display=''; timerEl.textContent='0:00'; $('#recHint').textContent='ボタンを押して話し、もう一度押すと止まります（最長3分）';
+});
+
+/* --- 音声ファイル --- */
+var fileObj=null;
+$('#fileIn').addEventListener('change', function(){
+  var f=this.files && this.files[0]; if(!f) return;
+  if (f.size > MAX_FILE_BYTES) { $('#fileName').textContent='ファイルが大きすぎます（8MBまで）。短いものを選んでください。'; this.value=''; return; }
+  fileObj=f; $('#fileName').textContent='選んだファイル：'+f.name+'（'+(f.size/1024/1024).toFixed(1)+'MB）'; $('#fileReset').style.display='inline-block';
+});
+$('#fileReset').addEventListener('click', function(){ fileObj=null; $('#fileIn').value=''; $('#fileName').textContent=''; this.style.display='none'; });
+
+/* --- 送信 --- */
+function toB64(blob){
+  return new Promise(function(res,rej){
+    var r=new FileReader();
+    r.onload=function(){ res(String(r.result).split(',')[1]||''); };
+    r.onerror=function(){ rej(new Error('read')); };
+    r.readAsDataURL(blob);
+  });
+}
+function mimeExt(m){ m=(m||'').toLowerCase(); if(m.indexOf('mp4')>-1||m.indexOf('m4a')>-1||m.indexOf('aac')>-1) return 'm4a'; if(m.indexOf('ogg')>-1) return 'ogg'; if(m.indexOf('mpeg')>-1||m.indexOf('mp3')>-1) return 'mp3'; if(m.indexOf('wav')>-1) return 'wav'; return 'webm'; }
+
+$('#f').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var msg=$('#msg'); msg.textContent='';
+  var ai = $$('input[name=ai]:checked').map(function(x){return x.value;});
+  var freq=$('input[name=freq]:checked'), plan=$('input[name=plan]:checked'), med=$('input[name=med]:checked');
+  var missing = !ai.length ? 'c1' : !freq ? 'c2' : !plan ? 'c3' : !med ? 'c4' : '';
+  if (missing) {
+    msg.textContent='1〜4は、ひとつずつ選んでください。';
+    var el=$('#'+missing); el.scrollIntoView({behavior:'smooth',block:'center'}); return;
+  }
+  if (mr && mr.state==='recording') stopRec();
+  var btn=$('#send'); btn.disabled=true; btn.textContent='送信中…';
+  var audioBlob = recBlob || fileObj || null;
+  var audioName = recBlob ? ('rec.'+mimeExt(recMime)) : (fileObj ? fileObj.name : '');
+  var audioMime = recBlob ? recMime : (fileObj ? (fileObj.type||'audio/mpeg') : '');
+  var base = {
+    website: $('#website').value,
+    test: isTest,
+    name: $('#name').value.trim(),
+    ai: ai, otherAi: other.checked ? $('#otherAi').value.trim() : '',
+    freq: freq.value, plan: plan.value, med: med.value,
+    free: $('#free').value.trim(),
+    audioSec: recBlob ? Math.round(recSec) : 0,
+    ua: ua.slice(0,160), inLine: inLine
+  };
+  var p = audioBlob ? toB64(audioBlob).then(function(b){ base.audio={name:audioName,mime:audioMime,base64:b}; return base; }) : Promise.resolve(base);
+  p.then(function(payload){
+    if (!ENDPOINT) { return {ok:true, demo:true}; }
+    // text/plain にして、事前確認（preflight）を避ける
+    return fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(function(r){ return r.json(); });
+  }).then(function(res){
+    if (!res || !res.ok) throw new Error((res&&res.error)||'server');
+    $('#formView').style.display='none'; $('#progress').style.display='none';
+    $('#thanks').style.display='block'; window.scrollTo(0,0);
+    if (res.demo) { var t=$('#testNote'); t.style.display='block'; t.textContent='テストモードです。送信先がまだ設定されていないため、答えはどこにも送られていません。'; }
+  }).catch(function(){
+    btn.disabled=false; btn.textContent='送信する';
+    msg.textContent='送信できませんでした。電波のよいところで、もう一度「送信する」を押してください。';
+  });
+});
+updateProgress();
+})();
+</script>
+</body>
+</html>
